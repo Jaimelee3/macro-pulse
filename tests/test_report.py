@@ -24,6 +24,13 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(obs[0], (date(2025, 1, 1), 100.0))
 
 
+class ApiParseTests(unittest.TestCase):
+    def test_api_json(self):
+        from macropulse.fred import parse_api_json
+        body = '{"observations":[{"date":"2025-01-01","value":"1.5"},{"date":"2025-02-01","value":"."}]}'
+        self.assertEqual(parse_api_json(body), [(date(2025, 1, 1), 1.5)])
+
+
 class TransformTests(unittest.TestCase):
     def test_mom(self):
         out = transform(MOM, parse_csv(CSV))

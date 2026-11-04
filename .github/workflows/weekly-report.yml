@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Build report from FRED
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -m macropulse --out reports
       - name: Commit report
         run: |

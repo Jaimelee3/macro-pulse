@@ -35,7 +35,7 @@ Data skewed hotter on the latest prints: 7 indicators ran hotter, 2 cooler, out 
 
 ## Run it
 
-Standard library only. No API key needed because it uses FRED's public CSV endpoint.
+Standard library only. Locally it works without a key, using FRED's public CSV endpoint. The scheduled Action uses the official FRED API, because the CSV endpoint times out from cloud runners. It reads a free key from the `FRED_API_KEY` repo secret.
 
 ```bash
 python -m macropulse --out reports
