@@ -1,6 +1,6 @@
-# Macro Pulse: week of 2026-12-01
+# Macro Pulse: week of 2026-12-08
 
-Data skewed **hotter** on the latest prints: 6 indicators ran hotter, 3 cooler, out of 9 tracked.
+Data was **mixed** on the latest prints: 5 indicators ran hotter, 4 cooler, out of 9 tracked.
 
 _Hotter_ means the change points to a stronger economy or more inflation pressure. _Cooler_ means the opposite. Source: FRED, Federal Reserve Bank of St. Louis.
 
@@ -8,9 +8,9 @@ _Hotter_ means the change points to a stronger economy or more inflation pressur
 
 | Indicator | Latest | As of | Change | Read | Last 12 |
 |---|---:|---|---:|---|---|
-| JOLTS job openings | 7,523k | Sep 2026 | +333k | hotter | `▅▃▁▅▃▃█▇▅▆▅▇` |
-| JOLTS quits rate | 2.1% | Sep 2026 | +0.2pp | hotter | `▁▄▄▄▁▄▁▄▄▁▁█` |
-| Unemployment rate | 4.1% | Oct 2026 | -0.1pp | hotter | `█▆▄▆▄▄▄▂▁▁▂▁` |
+| JOLTS job openings | 7,739k | Oct 2026 | +214k | hotter | `▂▁▅▃▂▇▆▄▅▄▆█` |
+| JOLTS quits rate | 2.1% | Oct 2026 | -0.1pp | cooler | `▃▃▃▁▃▁▃▃▁▁█▅` |
+| Unemployment rate | 4.0% | Nov 2026 | -0.1pp | hotter | `█▆█▆▆▆▄▂▂▄▂▁` |
 
 ## Inflation
 
